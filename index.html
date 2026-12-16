@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madina Otabekova · Biomedical engineering &amp; research</title>
+  <meta name="description" content="Madina Otabekova: aspiring biomedical engineer and researcher working on machine learning for medical imaging. Founder of InfoSeeker and The Debate League.">
+  <meta property="og:title" content="Madina Otabekova">
+  <meta property="og:description" content="Aspiring biomedical engineer and researcher: machine learning for medical imaging, research, debate.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="mark" href="#top" aria-label="Back to top">MO</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero page" id="top">
+      <div class="margin">
+        <p class="note">Notebook of</p>
+      </div>
+      <div class="body">
+        <h1>Madina<br>Otabekova</h1>
+        <p class="lede">Aspiring biomedical engineer and researcher, working on machine learning for medical images. Founder of InfoSeeker and The Debate League.</p>
+        <ul class="links">
+          <li><a class="btn primary" href="mailto:madina.otabekova07@gmail.com">Email me</a></li>
+          <li><a class="btn" href="https://github.com/infoseekermadina">GitHub</a></li>
+          <li><a class="btn" href="https://t.me/infoseekermadina">Telegram</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page" id="research" aria-labelledby="research-h">
+      <div class="margin"><h2 id="research-h">Research</h2></div>
+      <div class="body">
+        <article class="feature">
+          <figure class="fig">
+            <svg viewBox="0 0 320 240" role="img" aria-labelledby="fig1-t">
+              <title id="fig1-t">Stylised chest X-ray with two predicted nodule boxes</title>
+              <rect width="320" height="240" rx="10" class="film"/>
+              <g class="lung" fill="none" stroke-width="2">
+                <path d="M160 26v58"/>
+                <path d="M160 84q-24 8-38 32M160 84q24 8 38 32"/>
+                <path d="M142 56C92 56 66 122 70 176c3 30 38 38 67 23 11-6 14-22 14-43V86z"/>
+                <path d="M178 56c50 0 76 66 72 120-3 30-38 38-67 23-11-6-14-22-14-43V86z"/>
+              </g>
+              <rect x="96" y="112" width="30" height="30" rx="3" class="box-a"/>
+              <rect x="96" y="96" width="70" height="14" rx="3" class="tag-a"/>
+              <text x="100" y="107" class="tag-t">nodule 0.71</text>
+              <rect x="204" y="150" width="24" height="24" rx="3" class="box-b"/>
+              <rect x="204" y="134" width="70" height="14" rx="3" class="tag-b"/>
+              <text x="208" y="145" class="tag-t">nodule 0.96</text>
+            </svg>
+            <figcaption><b>Fig. 1</b> Two detectors, one X-ray: YOLO11s (solid) and Faster R-CNN (dashed). Illustration, not a real case.</figcaption>
+          </figure>
+          <div class="feature-text">
+            <h3>Lung nodule detection with YOLO</h3>
+            <p class="kicker">Course project, AI in Healthcare and Ethics, 2026</p>
+            <p>Can a fast one-stage detector find lung nodules on chest X-rays as well as a two-stage one? With two teammates I trained YOLO11s and a Faster R-CNN baseline on the public NODE21 dataset (4,882 radiographs) and tested both once, with one shared script.</p>
+            <dl class="stats">
+              <div><dt>Nodules found on the test set</dt><dd>115 of 220 <span>YOLO11s</span></dd></div>
+              <div><dt>Faster R-CNN, same test</dt><dd>123 of 220</dd></div>
+              <div><dt>Difference</dt><dd>not significant <span>p = 0.29</span></dd></div>
+            </dl>
+            <p>My part: the YOLO training on Kaggle GPUs, the technique and the code repository.</p>
+            <a class="more" href="https://github.com/infoseekermadina/lung-nodule-detection-yolo">Read the code and results on GitHub</a>
+          </div>
+        </article>
+
+        <ul class="entries">
+          <li>
+            <h3>Research Assistant</h3>
+            <p>AI applications in nanomedicine</p>
+          </li>
+          <li>
+            <h3>Medical Lab Assistant</h3>
+            <p>Allergy and pulmonology research</p>
+          </li>
+          <li>
+            <h3>Intern, Ministry of Ecology</h3>
+            <p>Environmental research</p>
+          </li>
+          <li>
+            <h3>Vice Captain, QVANT</h3>
+            <p>Youth Science &amp; Research Innovation Center</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page" id="leadership" aria-labelledby="lead-h">
+      <div class="margin"><h2 id="lead-h">Leadership</h2></div>
+      <div class="body">
+        <ul class="entries">
+          <li>
+            <h3>Founder, InfoSeeker</h3>
+          </li>
+          <li>
+            <h3>Founder, The Debate League</h3>
+            <p>Has trained more than 300 students in debate.</p>
+          </li>
+          <li>
+            <h3>Co-Founder, Online Research Workshop</h3>
+            <p>United Scholars Program</p>
+          </li>
+          <li>
+            <h3>Public Health Advocate</h3>
+            <p>Skate&amp;Save campaign</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page" id="awards" aria-labelledby="awards-h">
+      <div class="margin"><h2 id="awards-h">Awards</h2></div>
+      <div class="body">
+        <ul class="awards">
+          <li><strong>1st place</strong> Nationwide Debate Championship</li>
+          <li><strong>1st place</strong> Collaborative Writing, World Scholar's Cup</li>
+          <li><strong>1st place</strong> Zakovat, Uzbek QuizBowl Competition, with Team Badr</li>
+          <li><strong>Team Captain</strong> Virtual Global Hackathon 2023, Data Analysis category</li>
+          <li><strong>Top 10</strong> Ambassador Award, Crimson Education</li>
+          <li><strong>Youngest</strong> Debate Adjudicator in regional and global rounds</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page" id="skills" aria-labelledby="skills-h">
+      <div class="margin"><h2 id="skills-h">Toolkit</h2></div>
+      <div class="body two">
+        <div>
+          <h3>Technical</h3>
+          <ul class="chips">
+            <li>Python</li><li>PyTorch</li><li>Ultralytics YOLO</li><li>Object detection</li>
+            <li>Medical image data</li><li>Kaggle notebooks</li><li>Data analysis</li><li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+        <div>
+          <h3>People</h3>
+          <ul class="chips">
+            <li>Public speaking</li><li>Debate coaching</li><li>Leadership</li>
+            <li>Critical thinking</li><li>Problem-solving</li><li>Research writing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="about" aria-labelledby="about-h">
+      <div class="margin"><h2 id="about-h">Off the clock</h2></div>
+      <div class="body">
+        <p class="about">Graduated from Synergy School (formerly Sodiq School) in June 2024. When I'm not training models I'm usually reading a mystery novel, skateboarding, baking, writing stories or playing chess.</p>
+      </div>
+    </section>
+
+    <section class="page contact" id="contact" aria-labelledby="contact-h">
+      <div class="margin"><h2 id="contact-h">Contact</h2></div>
+      <div class="body">
+        <p class="big">Email is the fastest way to reach me.</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:madina.otabekova07@gmail.com">madina.otabekova07@gmail.com</a></li>
+          <li><span>Telegram</span><a href="https://t.me/infoseekermadina">@infoseekermadina</a></li>
+          <li><span>GitHub</span><a href="https://github.com/infoseekermadina">infoseekermadina</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 Madina Otabekova</p>
+  </footer>
+</body>
+</html>
